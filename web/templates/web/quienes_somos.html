@@ -1,0 +1,49 @@
+
+{% extends 'base.html' %}
+
+{% block title %}Quiénes Somos | Fundación Faro{% endblock %}
+{% block meta_description %}Conoce el propósito, visión, misión y valores de Fundación Faro para el Desarrollo del Talento.{% endblock %}
+
+{% block content %}
+<section class="home-section">
+    <div class="container">
+        <div class="section-heading">
+            <h1>Quiénes Somos</h1>
+            <p>
+                Somos una fundación orientada a identificar, formar y acompañar
+                talento joven con una mirada exigente, humana y transformadora.
+            </p>
+        </div>
+
+        <div class="cards-grid two-columns">
+            <article class="card">
+                <h3>Propósito</h3>
+                <p>{{ proposito }}</p>
+            </article>
+
+            <article class="card">
+                <h3>Visión</h3>
+                <p>{{ vision }}</p>
+            </article>
+
+            <article class="card">
+                <h3>Misión</h3>
+                <p>{{ mision }}</p>
+            </article>
+
+            <article class="card">
+                <h3>Valores</h3>
+                {% if valores %}
+                    <ul class="pilot-list">
+                        {% for valor in valores %}
+                            <li>{{ valor }}</li>
+                        {% endfor %}
+                    </ul>
+                {% else %}
+                    <p>No hay valores definidos todavía.</p>
+                {% endif %}
+            </article>
+        </div>
+    </div>
+</section>
+{% endblock %}

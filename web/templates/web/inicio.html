@@ -1,0 +1,184 @@
+{% extends 'base.html' %}
+
+{% block title %}Inicio | Fundación Faro{% endblock %}
+{% block meta_description %}Fundación Faro impulsa el desarrollo de estudiantes con altas capacidades mediante una propuesta educativa desafiante, humana y diferenciada.{% endblock %}
+
+{% block content %}
+
+<section class="hero-section">
+    <div class="hero-overlay"></div>
+
+    <div class="container hero-content">
+        <div class="hero-text">
+            <span class="hero-badge">Desarrollo del Talento</span>
+            <h1>{{ titulo_hero }}</h1>
+            <p>{{ subtitulo_hero }}</p>
+
+            <div class="hero-actions">
+                <a href="{% url 'programa_piloto' %}" class="btn btn-primary">Conoce el Programa Piloto</a>
+                <a href="{% url 'quienes_somos' %}" class="btn btn-secondary">Quiénes Somos</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="home-section">
+    <div class="container">
+        <div class="section-heading">
+            <h2>Abrimos oportunidades para que el talento avance</h2>
+            <p>
+                Trabajamos para identificar, desarrollar y acompañar el potencial de estudiantes
+                con altas capacidades académicas, creativas y científicas.
+            </p>
+        </div>
+
+        <div class="cards-grid three-cols">
+            <article class="card">
+                <h3>Identificamos talento</h3>
+                <p>
+                    Reconocemos estudiantes con altas capacidades mirando más allá del rendimiento
+                    tradicional y valorando curiosidad, pensamiento complejo y profundidad intelectual.
+                </p>
+            </article>
+
+            <article class="card">
+                <h3>Desarrollamos potencial</h3>
+                <p>
+                    Diseñamos experiencias formativas exigentes, estimulantes y significativas,
+                    orientadas a explorar, crear, investigar y resolver problemas con profundidad.
+                </p>
+            </article>
+
+            <article class="card">
+                <h3>Acompañamos trayectorias</h3>
+                <p>
+                    Buscamos que cada estudiante proyecte su talento con confianza, propósito
+                    y conexión con desafíos reales del mundo actual.
+                </p>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section class="home-section section-alt">
+    <div class="container two-columns">
+        <div>
+            <div class="section-heading left">
+                <h2>Porque el talento también necesita oportunidades</h2>
+            </div>
+            <p>
+                Muchos estudiantes con altas capacidades no encuentran espacios acordes a su potencial.
+                Fundación Faro surge para aportar una respuesta concreta a esa realidad, combinando
+                exigencia intelectual, acompañamiento humano y oportunidades reales de crecimiento.
+            </p>
+        </div>
+
+        <div class="info-panel">
+            <h3>Una propuesta con propósito</h3>
+            <p>
+                Queremos construir un espacio donde el talento joven sea reconocido, desafiado
+                y acompañado de manera integral desde el sur de Chile.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="home-section">
+    <div class="container">
+        <div class="section-heading">
+            <h2>Una formación distinta para talentos que necesitan más</h2>
+            <p>
+                Una propuesta educativa que combina profundidad académica, creatividad,
+                pensamiento crítico y formación con propósito.
+            </p>
+        </div>
+
+        <div class="cards-grid four-cols">
+            <article class="card">
+                <h3>Altas capacidades</h3>
+                <p>Reconocemos distintas formas de potencial académico, creativo y científico.</p>
+            </article>
+
+            <article class="card">
+                <h3>STEM + Humanidades</h3>
+                <p>Integramos ciencia, tecnología y pensamiento crítico con visión humana.</p>
+            </article>
+
+            <article class="card">
+                <h3>Aprendizaje desafiante</h3>
+                <p>Promovemos experiencias exigentes, activas e interdisciplinarias.</p>
+            </article>
+
+            <article class="card">
+                <h3>Formación con propósito</h3>
+                <p>Queremos proyectar talento al servicio de futuros proyectos y comunidades.</p>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section class="home-section section-highlight">
+    <div class="container">
+        <div class="section-heading">
+            <h2>Comenzamos en Puerto Montt</h2>
+            <p>
+                Nuestro primer paso será un programa piloto con base en Puerto Montt y proyección regional,
+                orientado inicialmente a estudiantes de 1° medio.
+            </p>
+        </div>
+
+        <div class="pilot-panel">
+            <ul class="pilot-list">
+                <li><strong>Ciudad de inicio:</strong> Puerto Montt</li>
+                <li><strong>Alcance inicial:</strong> Regional</li>
+                <li><strong>Nivel de inicio:</strong> 1° medio</li>
+                <li><strong>Enfoque formativo:</strong> STEM + humanidades aplicadas</li>
+            </ul>
+
+            <a href="{% url 'programa_piloto' %}" class="btn btn-primary">Ver Programa Piloto</a>
+        </div>
+    </div>
+</section>
+
+<section class="home-section">
+    <div class="container">
+        <div class="section-heading">
+            <h2>Noticias y avances</h2>
+            <p>
+                Sigue de cerca los avances institucionales, actividades, convocatorias y novedades
+                de Fundación Faro.
+            </p>
+        </div>
+
+        {% if noticias_destacadas %}
+            <div class="cards-grid three-cols">
+                {% for noticia in noticias_destacadas %}
+                    <article class="card">
+                        <span class="card-tag">{{ noticia.categoria }}</span>
+                        <h3>{{ noticia.titulo }}</h3>
+                        <p>{{ noticia.resumen }}</p>
+                    </article>
+                {% endfor %}
+            </div>
+        {% else %}
+            <p>Aún no hay noticias destacadas publicadas.</p>
+        {% endif %}
+    </div>
+</section>
+
+<section class="cta-section">
+    <div class="container cta-box">
+        <h2>Queremos construir una comunidad que reconozca e impulse el talento joven</h2>
+        <p>
+            Fundación Faro busca reunir voluntades, capacidades y visión de futuro
+            para abrir nuevas oportunidades a estudiantes con altas capacidades.
+        </p>
+
+        <div class="hero-actions">
+            <a href="{% url 'contacto' %}" class="btn btn-primary">Contáctanos</a>
+            <a href="{% url 'programa_piloto' %}" class="btn btn-secondary">Conoce el Piloto</a>
+        </div>
+    </div>
+</section>
+
+{% endblock %}

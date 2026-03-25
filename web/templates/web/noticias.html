@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+
+{% block title %}Noticias | Fundación Faro{% endblock %}
+{% block meta_description %}Revisa noticias, avances, actividades y novedades institucionales de Fundación Faro.{% endblock %}
+
+{% block content %}
+<section class="home-section">
+    <div class="container">
+        <div class="section-heading">
+            <h1>Noticias</h1>
+            <p>
+                Conoce avances, actividades, hitos, convocatorias y novedades
+                de Fundación Faro.
+            </p>
+        </div>
+
+        {% if noticias %}
+            <div class="cards-grid three-cols">
+                {% for noticia in noticias %}
+                    <article class="card">
+                        <span class="card-tag">{{ noticia.categoria }}</span>
+                        <h3>{{ noticia.titulo }}</h3>
+                        <p>{{ noticia.resumen }}</p>
+                    </article>
+                {% endfor %}
+            </div>
+        {% else %}
+            <p>No hay noticias publicadas.</p>
+        {% endif %}
+    </div>
+</section>
+{% endblock %}

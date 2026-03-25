@@ -1,0 +1,70 @@
+{% extends 'base.html' %}
+
+{% block title %}Contacto | Fundación Faro{% endblock %}
+{% block meta_description %}Contáctate con Fundación Faro para obtener más información sobre su programa piloto, alianzas y desarrollo institucional.{% endblock %}
+
+{% block content %}
+<section class="home-section">
+    <div class="container">
+        <div class="section-heading">
+            <h1>Contacto</h1>
+            <p>
+                Estamos disponibles para responder consultas, explorar alianzas
+                y entregar más información sobre Fundación Faro.
+            </p>
+        </div>
+
+        <div class="two-columns">
+            <div class="card">
+                <h3>Escríbenos</h3>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label for="nombre">Nombre</label>
+                        <input id="nombre" name="nombre" type="text" placeholder="Tu nombre">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="apellido">Apellido</label>
+                        <input id="apellido" name="apellido" type="text" placeholder="Tu apellido">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="correo">Correo electrónico</label>
+                        <input id="correo" name="correo" type="email" placeholder="tucorreo@ejemplo.cl">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="telefono">Teléfono</label>
+                        <input id="telefono" name="telefono" type="text" placeholder="+56 9 ...">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="tipo_consulta">Tipo de consulta</label>
+                        <input id="tipo_consulta" name="tipo_consulta" type="text" placeholder="Información general, alianzas, piloto...">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="mensaje">Mensaje</label>
+                        <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu mensaje"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Enviar mensaje</button>
+                </form>
+            </div>
+
+            <div class="card">
+                <h3>Información de referencia</h3>
+                <ul class="pilot-list">
+                    <li><strong>Correo:</strong> {{ correo }}</li>
+                    <li><strong>Ubicación:</strong> {{ ubicacion }}</li>
+                </ul>
+
+                <p>
+                    Invitamos a personas, instituciones, comunidades educativas
+                    y actores del territorio a tomar contacto con nosotros.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

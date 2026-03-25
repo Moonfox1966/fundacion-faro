@@ -1,0 +1,31 @@
+{% extends 'base.html' %}
+
+{% block title %}Preguntas Frecuentes | Fundación Faro{% endblock %}
+{% block meta_description %}Resuelve tus dudas sobre Fundación Faro, altas capacidades, programa piloto y formas de contacto o colaboración.{% endblock %}
+
+{% block content %}
+<section class="home-section">
+    <div class="container">
+        <div class="section-heading">
+            <h1>Preguntas Frecuentes</h1>
+            <p>
+                Respondemos las principales dudas sobre la fundación, el programa
+                piloto y las formas de participación.
+            </p>
+        </div>
+
+        {% if preguntas %}
+            <div class="cards-grid">
+                {% for item in preguntas %}
+                    <article class="card">
+                        <h3>{{ item.pregunta }}</h3>
+                        <p>{{ item.respuesta }}</p>
+                    </article>
+                {% endfor %}
+            </div>
+        {% else %}
+            <p>No hay preguntas frecuentes cargadas todavía.</p>
+        {% endif %}
+    </div>
+</section>
+{% endblock %}

@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+
+{% block title %}Programa Piloto | Fundación Faro{% endblock %}
+{% block meta_description %}Descubre el programa piloto de Fundación Faro en Puerto Montt, orientado a estudiantes de 1° medio con altas capacidades.{% endblock %}
+
+{% block content %}
+<section class="home-section">
+    <div class="container">
+        <div class="section-heading">
+            <h1>Programa Piloto</h1>
+            <p>
+                Una experiencia formativa diseñada para estudiantes con altas
+                capacidades que necesitan un espacio de desarrollo desafiante,
+                estimulante y significativo.
+            </p>
+        </div>
+
+        <div class="pilot-panel">
+            <ul class="pilot-list">
+                <li><strong>Ciudad de inicio:</strong> {{ ciudad_inicio }}</li>
+                <li><strong>Alcance inicial:</strong> {{ alcance_inicial }}</li>
+                <li><strong>Nivel de inicio:</strong> {{ nivel_inicio }}</li>
+                <li><strong>Enfoque formativo:</strong> {{ enfoque_formativo }}</li>
+                <li><strong>Modalidad:</strong> {{ modalidad }}</li>
+                <li><strong>Cupos estimados:</strong> {{ cupos_estimados }}</li>
+            </ul>
+        </div>
+    </div>
+</section>
+{% endblock %}

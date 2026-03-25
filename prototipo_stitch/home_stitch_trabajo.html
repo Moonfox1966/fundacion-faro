@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="es">
+    <head>
+        <meta charset="utf-8"/>
+        <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+        <title>Fundación Faro | Desarrollo del Talento</title>
+        <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+        <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+        <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+        <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+        <script id="tailwind-config">
+                tailwind.config = {
+                    darkMode: "class",
+                    theme: {
+                        extend: {
+                            colors: {
+                                brand: {
+                                    navy: "#163A5F",
+                                    light: "#3FA7D6",
+                                    slate: "#F8FAFC"
+                                }
+                            },
+                            fontFamily: {
+                                "headline": ["Public Sans", "sans-serif"],
+                                "body": ["Public Sans", "sans-serif"],
+                                "label": ["Public Sans", "sans-serif"]
+                            },
+                            borderRadius: {
+                                "DEFAULT": "0.25rem",
+                                "lg": "0.5rem",
+                                "xl": "0.75rem",
+                                "full": "9999px"
+                            },
+                        },
+                    },
+                }
+            </script>
+        <style>
+            .material-symbols-outlined {
+                font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            }
+            .glass-card {
+                background: rgba(255, 255, 255, 0.8);
+                backdrop-filter: blur(12px);
+                border: 1px solid rgba(255, 255, 255, 0.3);
+            }
+        </style>
+    </head>
+    <body class="font-body bg-white text-slate-900 overflow-x-hidden">
+            <!-- TopNavBar -->
+            <nav class="fixed top-0 w-full z-50 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 shadow-sm">
+            <div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+            <div class="text-xl font-bold text-[#163A5F] dark:text-[#3FA7D6] tracking-tight">
+                        Fundación Faro
+            </div>
+        <div class="hidden md:flex items-center space-x-8">
+        <a class="font-sans text-sm font-semibold tracking-tight text-slate-600 dark:text-slate-300 hover:text-[#3FA7D6] transition-colors duration-200" href="#mision">Misión</a>
+        <a class="font-sans text-sm font-semibold tracking-tight text-slate-600 dark:text-slate-300 hover:text-[#3FA7D6] transition-colors duration-200" href="#programas">Programas</a>
+        <a class="font-sans text-sm font-semibold tracking-tight text-slate-600 dark:text-slate-300 hover:text-[#3FA7D6] transition-colors duration-200" href="#impacto">Impacto</a>
+        <a class="font-sans text-sm font-semibold tracking-tight text-slate-600 dark:text-slate-300 hover:text-[#3FA7D6] transition-colors duration-200" href="#alianzas">Alianzas</a>
+        <a class="font-sans text-sm font-semibold tracking-tight text-slate-600 dark:text-slate-300 hover:text-[#3FA7D6] transition-colors duration-200" href="#noticias">Noticias</a>
+        </div>
+        <div class="flex items-center gap-4">
+        <button class="bg-[#163A5F] text-white px-5 py-2 rounded-lg text-sm font-semibold hover:bg-[#3FA7D6] transition-all duration-300 shadow-md">
+                            Conoce el Piloto
+                        </button>
+        </div>
+        </div>
+        </nav>
+        <!-- Hero Section -->
+        <header class="relative min-h-screen flex items-center pt-20 overflow-hidden bg-brand-navy">
+            <div class="absolute inset-0 opacity-40">
+                <img alt="" class="w-full h-full object-cover" data-alt="Young student working in a modern laboratory environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnQAl4tV4FwTmDa595YC41hgCgExwIW0ghqNdQ59RhrJmMtkzXjZT0oF18AAVjtUvGQn3O-rbewu3agbrkhhVY0q6Nuq7-hp0iYkySekhXY7jkl8PPKGIG39b67zbpQkamYl5C49vnbGym9OEFZAo2p1TtneIaIAaQAkLvW9sJVJXse54HazRizxWlAAjtu7GU-MHoEFGcU4OcujD09N5aaKCrnI_oH6SaEZiXWn7IxemihYc-NOlcI9JQF5gcnRb-H3v5FX0PVOyK"/>
+                <div class="absolute inset-0 bg-gradient-to-r from-brand-navy via-brand-navy/80 to-transparent"></div>
+            </div>
+            <div class="relative max-w-7xl mx-auto px-8 grid lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-8">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-light/20 text-brand-light border border-brand-light/30 backdrop-blur-sm">
+                        <span class="material-symbols-outlined text-sm">lightbulb</span>
+                        <span class="text-xs font-bold tracking-widest uppercase">Desarrollo del Talento</span>
+                    </div>
+                    <h1 class="text-5xl md:text-7xl font-extrabold text-white leading-[1.1] tracking-tight">
+                                        Impulsamos el talento que puede <span class="text-brand-light">transformar</span> el futuro
+                    </h1>
+                    <p class="text-xl text-slate-300 max-w-xl leading-relaxed">
+                                        Fundación Faro nace para identificar, formar y acompañar a estudiantes con altas capacidades, brindando las herramientas necesarias para alcanzar su máximo potencial.
+                    </p>
+                    <div class="flex flex-wrap gap-4 pt-4">
+                        <button class="px-8 py-4 bg-brand-light text-brand-navy font-bold rounded-xl hover:scale-105 transition-transform shadow-lg shadow-brand-light/20">
+                                                Conoce el Programa Piloto
+                        </button>
+                        <button class="px-8 py-4 bg-transparent border-2 border-white/30 text-white font-bold rounded-xl hover:bg-white/10 transition-colors">
+                                                Quiénes Somos
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Qué Hacemos (Three-column layout) -->
+        <section class="py-24 bg-white" id="programas">
+            <div class="max-w-7xl mx-auto px-8">
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <h2 class="text-3xl md:text-4xl font-extrabold text-brand-navy mb-4">Nuestro Modelo de Intervención</h2>
+                    <div class="h-1.5 w-20 bg-brand-light mx-auto rounded-full"></div>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Card 1 -->
+                    <div class="group p-8 rounded-2xl border border-slate-100 bg-slate-50 hover:bg-brand-navy hover:text-white transition-all duration-500 hover:-translate-y-2 shadow-sm">
+                        <div class="w-16 h-16 rounded-xl bg-brand-light/10 text-brand-light flex items-center justify-center mb-6 group-hover:bg-white/20 group-hover:text-white transition-colors">
+                            <span class="material-symbols-outlined text-4xl">search_check</span>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4">Identificamos talento</h3>
+                        <p class="text-slate-600 group-hover:text-slate-300 leading-relaxed">
+                                                Implementamos procesos rigurosos de detección para reconocer altas capacidades en entornos educativos diversos.
+                        </p>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="group p-8 rounded-2xl border border-slate-100 bg-slate-50 hover:bg-brand-navy hover:text-white transition-all duration-500 hover:-translate-y-2 shadow-sm">
+                        <div class="w-16 h-16 rounded-xl bg-brand-light/10 text-brand-light flex items-center justify-center mb-6 group-hover:bg-white/20 group-hover:text-white transition-colors">
+                            <span class="material-symbols-outlined text-4xl">rocket_launch</span>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4">Desarrollamos potencial</h3>
+                        <p class="text-slate-600 group-hover:text-slate-300 leading-relaxed">
+                                                Programas extracurriculares diseñados para desafiar intelectualmente y fomentar la creatividad en niveles superiores.
+                        </p>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="group p-8 rounded-2xl border border-slate-100 bg-slate-50 hover:bg-brand-navy hover:text-white transition-all duration-500 hover:-translate-y-2 shadow-sm">
+                        <div class="w-16 h-16 rounded-xl bg-brand-light/10 text-brand-light flex items-center justify-center mb-6 group-hover:bg-white/20 group-hover:text-white transition-colors">
+                            <span class="material-symbols-outlined text-4xl">groups</span>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4">Acompañamos trayectorias</h3>
+                        <p class="text-slate-600 group-hover:text-slate-300 leading-relaxed">
+                                                Mentoría personalizada y apoyo socioemocional para asegurar un desarrollo integral y armónico de cada estudiante.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+            <!-- Por qué existimos (Two-column) -->
+        <section class="py-24 bg-brand-slate overflow-hidden">
+            <div class="max-w-7xl mx-auto px-8 grid lg:grid-cols-2 gap-16 items-center">
+                <div class="relative">
+                    <div class="absolute -top-4 -left-4 w-32 h-32 bg-brand-light/20 rounded-full blur-3xl">
+                    </div>
+                    <div class="relative rounded-3xl overflow-hidden shadow-2xl">
+                        <img alt="" class="w-full aspect-square object-cover" data-alt="Collaborative meeting in a modern institutional office" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXas15AYx7Vy_HdipPfNwQyioDo-NStrSrKbJhveRgVBmLimaIdJN1SXfRC44jOb5OquBCNEyNIdIt0eHFBAQicFjldsKpXAGfjF-DAOe4vMklgaZI9bMMlT40XquQgGf8TmDMul6QcJ1_MgoZl2xYECPzavgq7r0sT5ZagK29xZycEmBnC087vDoIpdPYlJ82TykV09XSC0DRvWG0ITppNTkxZmDjSm8Ncov7iowNxVH9LPxgB6kJCjhgU0TaAgX8t_NBfZfssP9m"/>
+                    </div>
+                </div>
+                <div class="space-y-6">
+                    <h2 class="text-3xl md:text-4xl font-extrabold text-brand-navy">Por qué existimos</h2>
+                    <div class="space-y-4 text-slate-700 leading-relaxed text-lg">
+                        <p>Chile enfrenta el desafío de no perder el potencial de sus mentes más brillantes por falta de oportunidades o identificación temprana.</p>
+                        <blockquote class="pl-6 border-l-4 border-brand-light py-2">
+                            <p class="text-xl italic font-medium text-brand-navy">"El talento está distribuido de manera equitativa, pero las oportunidades no. Nuestra misión es acortar esa brecha."</p>
+                        </blockquote>
+                        <p>En Fundación Faro, creemos que el desarrollo de las altas capacidades no es solo un acto de justicia educativa, sino una inversión estratégica para el progreso social, científico y cultural de nuestra región.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Nuestro Enfoque (Four-column grid) -->
+        <section class="py-24 bg-white" id="impacto">
+            <div class="max-w-7xl mx-auto px-8 text-center">
+                <h2 class="text-3xl md:text-4xl font-extrabold text-brand-navy mb-16">Pilares de nuestro enfoque</h2>
+                <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div class="p-6 text-center space-y-4">
+                        <div class="mx-auto w-12 h-12 flex items-center justify-center text-brand-light bg-brand-light/10 rounded-full">
+                            <span class="material-symbols-outlined">psychology</span>
+                        </div>
+                        <h4 class="font-bold text-lg">Altas capacidades</h4>
+                        <p class="text-sm text-slate-500">Focalización en el 5-10% superior de rendimiento cognitivo.</p>
+                    </div>
+                    <div class="p-6 text-center space-y-4">
+                    <div class="mx-auto w-12 h-12 flex items-center justify-center text-brand-light bg-brand-light/10 rounded-full">
+                        <span class="material-symbols-outlined">biotech</span>
+                    </div>
+                    <h4 class="font-bold text-lg">STEM + Humanidades</h4>
+                    <p class="text-sm text-slate-500">Curriculo integrado que une ciencia, tecnología y pensamiento crítico.</p>
+                </div>
+                <div class="p-6 text-center space-y-4">
+                    <div class="mx-auto w-12 h-12 flex items-center justify-center text-brand-light bg-brand-light/10 rounded-full">
+                        <span class="material-symbols-outlined">trending_up</span>
+                    </div>
+                    <h4 class="font-bold text-lg">Aprendizaje desafiante</h4>
+                    <p class="text-sm text-slate-500">Metodologías activas diseñadas para evitar la desmotivación escolar.</p>
+                </div>
+                <div class="p-6 text-center space-y-4">
+                    <div class="mx-auto w-12 h-12 flex items-center justify-center text-brand-light bg-brand-light/10 rounded-full">
+                        <span class="material-symbols-outlined">public</span>
+                    </div>
+                    <h4 class="font-bold text-lg">Formación con propósito</h4>
+                    <p class="text-sm text-slate-500">Orientación al impacto social y la responsabilidad ciudadana.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Programa Piloto (Banner Section) -->
+        <section class="py-12 px-8">
+            <div class="max-w-7xl mx-auto relative rounded-[2rem] overflow-hidden bg-brand-navy p-12 lg:p-20 text-white shadow-2xl">
+                <div class="absolute top-0 right-0 w-1/3 h-full opacity-10 pointer-events-none">
+                    <svg class="h-full w-full" preserveaspectratio="none" viewbox="0 0 100 100">
+                        <path d="M0 100 L100 0 L100 100 Z" fill="currentColor"></path>
+                    </svg>
+                </div>
+                <div class="relative z-10 grid lg:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <span class="px-4 py-1.5 bg-brand-light/20 text-brand-light rounded-full text-xs font-bold uppercase tracking-wider border border-brand-light/30">Novedades 2024</span>
+                        <h2 class="text-4xl md:text-5xl font-extrabold mt-6 mb-8">Comenzamos en Puerto Montt</h2>
+                    <div class="space-y-6 mb-10">
+                        <div class="flex items-center gap-4">
+                            <span class="material-symbols-outlined text-brand-light" style="font-variation-settings: 'FILL' 1;">location_on</span>
+                            <span class="text-lg">Ciudad de inicio: <span class="font-bold">Puerto Montt</span></span>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <span class="material-symbols-outlined text-brand-light" style="font-variation-settings: 'FILL' 1;">school</span>
+                            <span class="text-lg">Nivel: <span class="font-bold">1° medio</span></span>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <span class="material-symbols-outlined text-brand-light" style="font-variation-settings: 'FILL' 1;">verified</span>
+                            <span class="text-lg">Enfoque: <span class="font-bold">STEM + humanidades</span></span>
+                        </div>
+                    </div>
+                    <button class="px-8 py-4 bg-white text-brand-navy font-bold rounded-xl hover:bg-brand-light hover:text-white transition-all">
+                                            Ver Programa Piloto
+                    </button>
+                </div>
+                <div class="hidden lg:block">
+                    <div class="relative p-2 bg-white/5 rounded-3xl backdrop-blur-sm border border-white/10">
+                        <img alt="" class="rounded-2xl w-full h-80 object-cover" data-alt="Student focusing on a task in a bright classroom" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHy2W_WZlP6aVnFbqUn8NqfB_PhGhDmJA0OKQk76FLA37k3OACIdUvmgXYd1OGgEAgjpGIBiW8PCIRoAJKVX3R_SnSuJvnP5Khq1IUQl-GY9Wd7o9s_Y7RpyvVc87j5w8Ak68kev8VH_060iU6oHaXP5Yajl66nNlkQ7bAL_27x7MS2LoJkT-lOlrM6fLPMOSrBp2utJ5rfVe3XS3TU0jmwWkRiWxDzb2m6vDoXhfg59NlxEDJdBrvs64yAmktvfJ62xJfng6k1llN"/>
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quiénes Somos (Mission/Vision Grid) -->
+        <section class="py-24 bg-white" id="mision">
+            <div class="max-w-7xl mx-auto px-8">
+                <h2 class="text-3xl md:text-4xl font-extrabold text-brand-navy mb-16 text-center">Nuestra Identidad</h2>
+                <div class="grid md:grid-cols-2 gap-12">
+                    <div class="p-10 bg-slate-50 rounded-3xl border border-slate-100">
+                        <h3 class="text-2xl font-bold text-brand-navy mb-4 flex items-center gap-3">
+                            <span class="material-symbols-outlined text-brand-light">flag</span>
+                                    Misión
+                        </h3>
+                        <p class="text-slate-600 leading-relaxed text-lg">
+                                    Identificar y potenciar el talento de estudiantes con altas capacidades en regiones de Chile, proporcionando experiencias educativas de vanguardia que integren las STEM con las humanidades.
+                        </p>
+                    </div>
+                    <div class="p-10 bg-brand-navy text-white rounded-3xl">
+                        <h3 class="text-2xl font-bold mb-4 flex items-center gap-3">
+                            <span class="material-symbols-outlined text-brand-light">visibility</span>
+                                    Visión
+                        </h3>
+                        <p class="text-slate-300 leading-relaxed text-lg">
+                                    Ser el referente nacional en el desarrollo del talento joven, creando una red de líderes creativos e innovadores que contribuyan al desarrollo sostenible de sus comunidades.
+                        </p>
+                    </div>
+                    <div class="md:col-span-2 grid md:grid-cols-3 gap-8">
+                        <div class="p-8 border border-slate-100 rounded-3xl bg-white shadow-sm">
+                            <h4 class="font-bold text-xl mb-3 text-brand-navy">Propósito</h4>
+                            <p class="text-slate-500 text-sm">Transformar vidas a través de la educación de excelencia y el acompañamiento humano.</p>
+                        </div>
+                        <div class="p-8 border border-slate-100 rounded-3xl bg-white shadow-sm">
+                            <h4 class="font-bold text-xl mb-3 text-brand-navy">Valores</h4>
+                            <p class="text-slate-500 text-sm">Excelencia, integridad, curiosidad intelectual, equidad y compromiso social.</p>
+                        </div>
+                        <div class="p-8 border border-slate-100 rounded-3xl bg-white shadow-sm">
+                            <h4 class="font-bold text-xl mb-3 text-brand-navy">Alianzas</h4>
+                            <p class="text-slate-500 text-sm">Trabajamos con el sector público y privado para ampliar nuestro impacto territorial.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Noticias -->
+        <section class="py-24 bg-slate-50" id="noticias">
+            <div class="max-w-7xl mx-auto px-8">
+                <div class="flex justify-between items-end mb-12">
+                    <div>
+                        <h2 class="text-3xl md:text-4xl font-extrabold text-brand-navy">Noticias y Actualidad</h2>
+                        <p class="text-slate-500 mt-2">Sigue de cerca nuestros avances y hitos.</p>
+                    </div>
+                    <button class="hidden md:block text-brand-light font-bold hover:underline">Ver todas las noticias →</button>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <article class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow group">
+                        <div class="h-56 overflow-hidden">
+                            <img alt="" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Team of educators meeting to plan the program" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAIuxX9nI085cFfI3HlF1rzcxBnQquClHCDbsUd5Hf1nsZSaeuviWFttccVio_ftSj3buRoonZoMUv9hXl_vyRSAGVL03fMpGDaiMlnJRmtWLxF3fbCwd5CjYHpy0n8vIqwdearkaJm4R_FGGMyFbIQcleJ3D6K9d72fvAIRbSs14ciLiS2-bwAxgVF0HAZ7Jdu0YzbGyl2nGELLZCEjskMObbXxZ0P4OcaeyZ1Sx-IpyI8a8pq_zNRT_VgsqXjYRUytVDBJtc949ih"/>
+                        </div>
+                        <div class="p-6">
+                            <span class="text-xs font-bold text-brand-light uppercase">Institucional</span>
+                            <h4 class="text-xl font-bold text-brand-navy mt-2 mb-4 group-hover:text-brand-light transition-colors">Lanzamiento oficial de Fundación Faro</h4>
+                            <p class="text-slate-600 text-sm mb-4">Presentamos nuestra iniciativa ante autoridades regionales en Puerto Montt...</p>
+                            <time class="text-slate-400 text-xs">15 Oct, 2023</time>
+                        </div>
+                    </article>
+                    <article class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow group">
+                        <div class="h-56 overflow-hidden">
+                            <img alt="" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Science laboratory equipment in a modern school" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA07hoF38oQuX5UlLTNBIJgzIBi8Fzb_bD5ZgXXx0DKSVwwU4qmZSpR-9dHQQk5dtHVylyNSD28rIASn3ab5Yl3etkg9ejGE5taWvQSypdiZzjClJktJAA7-8PXBq-P2l1BPbHOBX-4wqeKVndSbx1YeK80Xw9YCM8oHdlEnah7IzIn90h8O-jDa4m3ELIcxFhWfUh7wRNsOqE-97qFyoUi7KKXmYYZe1M_oow5rrhXSiuQIuMjp9_ZxfZTG9cgxJlrAx2Xf7y-GcUf"/>
+                        </div>
+                        <div class="p-6">
+                            <span class="text-xs font-bold text-brand-light uppercase">Programas</span>
+                            <h4 class="text-xl font-bold text-brand-navy mt-2 mb-4 group-hover:text-brand-light transition-colors">Abierto proceso de selección para el Piloto</h4>
+                            <p class="text-slate-600 text-sm mb-4">Iniciamos la búsqueda de los primeros estudiantes para el programa 2024...</p>
+                            <time class="text-slate-400 text-xs">22 Nov, 2023</time>
+                        </div>
+                    </article>
+                    <article class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow group">
+                        <div class="h-56 overflow-hidden">
+                            <img alt="" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Happy students collaborating on a creative project" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtJ8VPvhjPazbbLvMxCxM15qrcCtVJV7Qr-Q9_KIzpAZ4zXWb_IdmKJDyp26p9juFP06wqTe6ij1v-sflNkWwE9P0N9sBsAaGgaJwUWEzxwUo7K-gP43gfluFzIT305ZzzTbKnM7VW3xCAe8NRBo62D2lXiONy-N2kOx2UvVGDj2D7xJnAjbfYlOpwUmTDnbX1Xb2F3uurqUBOSUnCgnuz_L0_GFksz0gi6dlJ-mxaUD-LY4EwRSlEIeDZgfuqiVMU9Jiy2vM7PRsL"/>
+                        </div>
+                        <div class="p-6">
+                            <span class="text-xs font-bold text-brand-light uppercase">Educación</span>
+                            <h4 class="text-xl font-bold text-brand-navy mt-2 mb-4 group-hover:text-brand-light transition-colors">Seminario sobre Altas Capacidades</h4>
+                            <p class="text-slate-600 text-sm mb-4">Expertos nacionales discuten el futuro de la educación especial en Chile...</p>
+                            <time class="text-slate-400 text-xs">05 Dic, 2023</time>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="py-24 bg-white">
+            <div class="max-w-4xl mx-auto px-8">
+                <h2 class="text-3xl font-extrabold text-brand-navy mb-12 text-center">Preguntas Frecuentes</h2>
+                <div class="space-y-4">
+                    <details class="group bg-slate-50 rounded-2xl border border-slate-100 p-6 [&amp;_summary::-webkit-details-marker]:hidden cursor-pointer" open="">
+                        <summary class="flex items-center justify-between text-lg font-bold text-brand-navy">
+                                                ¿Qué son las altas capacidades?
+                            <span class="material-symbols-outlined group-open:rotate-180 transition-transform text-brand-light">expand_more</span>
+                        </summary>
+                        <p class="mt-4 text-slate-600 leading-relaxed">
+                                                Se refieren a estudiantes que demuestran un nivel de aptitud o competencia significativamente superior en uno o más dominios, como la capacidad intelectual general, aptitud académica específica, pensamiento creativo o liderazgo.
+                        </p>
+                    </details>
+                    <details class="group bg-slate-50 rounded-2xl border border-slate-100 p-6 [&amp;_summary::-webkit-details-marker]:hidden cursor-pointer">
+                        <summary class="flex items-center justify-between text-lg font-bold text-brand-navy">
+                                                ¿Cómo funciona el proceso de selección para el piloto?
+                                                <span class="material-symbols-outlined group-open:rotate-180 transition-transform text-brand-light">expand_more</span>
+                        </summary>
+                        <p class="mt-4 text-slate-600 leading-relaxed">
+                                                El proceso consta de tres etapas: postulación inicial por parte de los colegios, aplicación de pruebas estandarizadas de potencial y entrevistas personales con los estudiantes y sus familias.
+                        </p>
+                    </details>
+                    <details class="group bg-slate-50 rounded-2xl border border-slate-100 p-6 [&amp;_summary::-webkit-details-marker]:hidden cursor-pointer">
+                        <summary class="flex items-center justify-between text-lg font-bold text-brand-navy">
+                                                ¿El programa tiene algún costo para las familias?
+                                                <span class="material-symbols-outlined group-open:rotate-180 transition-transform text-brand-light">expand_more</span>
+                        </summary>
+                        <p class="mt-4 text-slate-600 leading-relaxed">
+                                                Para el programa piloto en Puerto Montt, la participación es gratuita para los estudiantes seleccionados, gracias al apoyo de nuestros socios fundadores y aliados estratégicos.
+                        </p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+            <!-- Contacto -->
+        <section class="py-24 bg-brand-navy text-white" id="alianzas">
+            <div class="max-w-7xl mx-auto px-8 grid lg:grid-cols-2 gap-16">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-extrabold mb-8">Ponte en contacto con nosotros</h2>
+                    <p class="text-slate-300 text-lg mb-12">Estamos buscando construir alianzas que potencien el desarrollo de nuestros talentos regionales. Si eres una empresa, institución educativa o quieres saber más, escríbenos.</p>
+                    <div class="space-y-8">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-white/10 rounded-xl flex items-center justify-center text-brand-light">
+                                <span class="material-symbols-outlined">location_on</span>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg">Dirección</h4>
+                                <p class="text-slate-400">Calle San Juan 450, Edificio Pacífico, Puerto Montt, Región de Los Lagos.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-white/10 rounded-xl flex items-center justify-center text-brand-light">
+                                <span class="material-symbols-outlined">mail</span>
+                            </div>
+                        <div>
+                            <h4 class="font-bold text-lg">Email</h4>
+                            <p class="text-slate-400">contacto@fundacionfaro.cl</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-white rounded-3xl p-8 lg:p-10 shadow-xl">
+                <form class="space-y-6">
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div class="space-y-2">
+                            <label class="text-sm font-bold text-slate-700">Nombre completo</label>
+                            <input class="w-full px-4 py-3 rounded-xl border border-slate-200 text-slate-900 focus:ring-2 focus:ring-brand-light focus:border-transparent" placeholder="Ej: Juan Pérez" type="text"/>
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-sm font-bold text-slate-700">Correo electrónico</label>
+                            <input class="w-full px-4 py-3 rounded-xl border border-slate-200 text-slate-900 focus:ring-2 focus:ring-brand-light focus:border-transparent" placeholder="juan@ejemplo.com" type="email"/>
+                        </div>
+                    </div>
+                    <div class="space-y-2">
+                        <label class="text-sm font-bold text-slate-700">Asunto</label>
+                        <select class="w-full px-4 py-3 rounded-xl border border-slate-200 text-slate-900 focus:ring-2 focus:ring-brand-light focus:border-transparent">
+                            <option>Información General</option>
+                            <option>Programa Piloto</option>
+                            <option>Alianzas Estratégicas</option>
+                            <option>Prensa</option>
+                        </select>
+                    </div>
+                    <div class="space-y-2">
+                        <label class="text-sm font-bold text-slate-700">Mensaje</label>
+                        <textarea class="w-full px-4 py-3 rounded-xl border border-slate-200 text-slate-900 focus:ring-2 focus:ring-brand-light focus:border-transparent" placeholder="¿Cómo podemos ayudarte?" rows="4"></textarea>
+                    </div>
+                    <button class="w-full py-4 bg-brand-navy text-white font-bold rounded-xl hover:bg-brand-light transition-colors shadow-lg" type="submit">
+                                        Enviar mensaje
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+        <!-- Footer -->
+        <footer class="bg-[#163A5F] dark:bg-slate-950 text-white dark:text-slate-100 border-t border-white/10">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-8 py-16 max-w-7xl mx-auto">
+                <div class="space-y-6">
+                    <div class="text-lg font-bold text-white">Fundación Faro</div>
+                    <p class="text-slate-300 text-sm leading-relaxed">
+                                Identificando y nutriendo el potencial excepcional de la juventud chilena para un futuro con propósito.
+                    </p>
+                    <div class="flex gap-4">
+                        <a class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center hover:bg-brand-light transition-colors" href="#">
+                            <span class="sr-only">LinkedIn</span>
+                            <svg class="w-4 h-4" fill="currentColor" viewbox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"></path></svg>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-6">Navegación</h4>
+                    <ul class="space-y-4">
+                    <li><a class="text-slate-300 hover:text-white underline decoration-[#3FA7D6] transition-all text-sm" href="#">Inicio</a></li>
+                    <li><a class="text-slate-300 hover:text-white underline decoration-[#3FA7D6] transition-all text-sm" href="#mision">Nosotros</a></li>
+                    <li><a class="text-slate-300 hover:text-white underline decoration-[#3FA7D6] transition-all text-sm" href="#programas">Programas</a></li>
+                    <li><a class="text-slate-300 hover:text-white underline decoration-[#3FA7D6] transition-all text-sm" href="#noticias">Noticias</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-6">Legales</h4>
+                    <ul class="space-y-4">
+                    <li><a class="text-slate-300 hover:text-white underline decoration-[#3FA7D6] transition-all text-sm" href="#">Privacidad</a></li>
+                    <li><a class="text-slate-300 hover:text-white underline decoration-[#3FA7D6] transition-all text-sm" href="#">Términos de Uso</a></li>
+                    <li><a class="text-slate-300 hover:text-white underline decoration-[#3FA7D6] transition-all text-sm" href="#">Transparencia</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-6">Contacto</h4>
+                    <ul class="space-y-4 text-sm text-slate-300">
+                    <li class="flex items-center gap-2"><span class="material-symbols-outlined text-xs">mail</span> contacto@fundacionfaro.cl</li>
+                    <li class="flex items-center gap-2"><span class="material-symbols-outlined text-xs">location_on</span> Puerto Montt, Chile</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-white/10 py-8 text-center text-xs text-slate-400">
+                        © 2024 Fundación Faro. Todos los derechos reservados.
+            </div>
+        </footer>
+    </body>
+</html>
